@@ -1,6 +1,28 @@
 {
   "cycles": [
     {
+      "id": "71c0a03b-789b-4f0b-a4be-a269c47b685e",
+      "startedAt": "2026-12-02T05:52:48.486Z",
+      "finishedAt": "2026-12-02T05:52:57.242Z",
+      "status": "failed",
+      "reason": "Editorial judgment could not run (groq:llama-3.3-70b-versatile: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n; groq:llama-3.1-8b-instant: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.1-8b-instant` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n; gemini:gemini-2.0-flash: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen). Nothing was published.",
+      "domain": "AI Security",
+      "discovered": 43,
+      "kept": 9,
+      "dropped": 34,
+      "failures": [
+        {
+          "source": "arxiv",
+          "error": "HTTP 403",
+          "attempts": 1
+        }
+      ],
+      "memory": {
+        "available": false,
+        "failures": 9
+      }
+    },
+    {
       "id": "7096b448-1de7-45c8-bd3c-ac9329e6dfa8",
       "startedAt": "2026-12-01T06:58:02.769Z",
       "finishedAt": "2026-12-01T06:58:03.804Z",
@@ -3242,22 +3264,6 @@
       "memory": {
         "available": false,
         "failures": 4
-      }
-    },
-    {
-      "id": "44079370-76fa-4149-b482-28d8a518e198",
-      "startedAt": "2026-10-05T14:52:39.307Z",
-      "finishedAt": "2026-10-05T14:52:48.086Z",
-      "status": "failed",
-      "reason": "Editorial judgment could not run (groq:llama-3.3-70b-versatile: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n; groq:llama-3.1-8b-instant: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.1-8b-instant` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n; gemini:gemini-2.0-flash: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen). Nothing was published.",
-      "domain": "AI Security",
-      "discovered": 45,
-      "kept": 6,
-      "dropped": 40,
-      "failures": [],
-      "memory": {
-        "available": false,
-        "failures": 1
       }
     }
   ]
