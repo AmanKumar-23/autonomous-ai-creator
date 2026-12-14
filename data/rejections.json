@@ -6,8 +6,8 @@
       "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
       "reason": "only generic AI vocabulary matched (ai), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-13T23:53:15.146Z",
-      "cycleId": "04769966-f13a-4c56-9253-204bb7009504"
+      "rejectedAt": "2026-12-14T14:25:25.939Z",
+      "cycleId": "48fb6e3c-88d2-4233-8b75-c8714afb3985"
     },
     {
       "id": "hackernews:50868301",
@@ -15,8 +15,8 @@
       "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
       "reason": "only generic AI vocabulary matched (ai), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-13T23:53:15.146Z",
-      "cycleId": "04769966-f13a-4c56-9253-204bb7009504"
+      "rejectedAt": "2026-12-14T14:25:25.939Z",
+      "cycleId": "48fb6e3c-88d2-4233-8b75-c8714afb3985"
     },
     {
       "id": "hackernews:50866918",
@@ -24,8 +24,8 @@
       "url": "https://eve.security/blog/watch-ai-agent-risk-unfold-in-real-time",
       "reason": "only generic AI vocabulary matched (ai), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-13T23:53:15.146Z",
-      "cycleId": "04769966-f13a-4c56-9253-204bb7009504"
+      "rejectedAt": "2026-12-14T14:25:25.939Z",
+      "cycleId": "48fb6e3c-88d2-4233-8b75-c8714afb3985"
     },
     {
       "id": "hackernews:50865902",
@@ -33,17 +33,17 @@
       "url": "https://github.com/gkurt/agent-hardware",
       "reason": "only generic AI vocabulary matched (ai), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-13T23:53:15.146Z",
-      "cycleId": "04769966-f13a-4c56-9253-204bb7009504"
+      "rejectedAt": "2026-12-14T14:25:25.939Z",
+      "cycleId": "48fb6e3c-88d2-4233-8b75-c8714afb3985"
     },
     {
-      "id": "hackernews:50862725",
-      "title": "AI's \"soft nationalization\" hits clearance snag",
-      "url": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
-      "reason": "only generic AI vocabulary matched (ai), nothing specific to the domain",
+      "id": "hackernews:50888139",
+      "title": "We Pentested 11 Startups: Our Security Advice for the AI Era",
+      "url": "https://paddysec.com/blog/ai-startup-security-pentest-lessons/",
+      "reason": "same story as \"We Pentested 11 Startups: Our Security Advice for the AI Era\" from hackernews",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-13T23:53:15.146Z",
-      "cycleId": "04769966-f13a-4c56-9253-204bb7009504"
+      "rejectedAt": "2026-12-14T14:25:25.939Z",
+      "cycleId": "48fb6e3c-88d2-4233-8b75-c8714afb3985"
     },
     {
       "id": "hackernews:50879674",
@@ -51,8 +51,8 @@
       "url": "https://www.air.security/blog-posts/ai-hulud",
       "reason": "same story as \"AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading\" from hackernews",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-13T23:53:15.146Z",
-      "cycleId": "04769966-f13a-4c56-9253-204bb7009504"
+      "rejectedAt": "2026-12-14T14:25:25.939Z",
+      "cycleId": "48fb6e3c-88d2-4233-8b75-c8714afb3985"
     },
     {
       "id": "hackernews:50878976",
@@ -60,14 +60,23 @@
       "url": "https://news.ycombinator.com/item?id=50878976",
       "reason": "same story as \"Ask HN: What are your predictions for 2027?\" from hackernews",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-13T23:53:15.146Z",
-      "cycleId": "04769966-f13a-4c56-9253-204bb7009504"
+      "rejectedAt": "2026-12-14T14:25:25.939Z",
+      "cycleId": "48fb6e3c-88d2-4233-8b75-c8714afb3985"
     },
     {
       "id": "hackernews:50872368",
       "title": "An AI Firm Found Chinese Code in 22 Security-Vetted US Military SW Packages",
       "url": "https://www.ibtimes.com/air-force-restricts-platform-one-over-code-dependencies-3810786",
       "reason": "same story as \"An AI Firm Found Chinese Code in 22 Security-Vetted US Military SW Packages\" from hackernews",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-14T14:25:25.939Z",
+      "cycleId": "48fb6e3c-88d2-4233-8b75-c8714afb3985"
+    },
+    {
+      "id": "hackernews:50862725",
+      "title": "AI's \"soft nationalization\" hits clearance snag",
+      "url": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
+      "reason": "only generic AI vocabulary matched (ai), nothing specific to the domain",
       "stage": "prefilter",
       "rejectedAt": "2026-12-13T23:53:15.146Z",
       "cycleId": "04769966-f13a-4c56-9253-204bb7009504"
@@ -1867,15 +1876,6 @@
       "id": "arxiv:2612.10327v1",
       "title": "Are Hypergraph Benchmarks Truly Higher Order? An Information Theoretic Evaluation",
       "url": "https://arxiv.org/abs/2612.10327v1",
-      "reason": "no domain term appears in the title or abstract",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-08T05:07:22.309Z",
-      "cycleId": "045d0050-7645-472c-9312-7069ce4be19f"
-    },
-    {
-      "id": "arxiv:2612.10320v1",
-      "title": "Different Strokes for Different Folks: Memory Transformation Routing for LLM Agents",
-      "url": "https://arxiv.org/abs/2612.10320v1",
       "reason": "no domain term appears in the title or abstract",
       "stage": "prefilter",
       "rejectedAt": "2026-12-08T05:07:22.309Z",
