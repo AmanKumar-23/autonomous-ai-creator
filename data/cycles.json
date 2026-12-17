@@ -1,6 +1,22 @@
 {
   "cycles": [
     {
+      "id": "f106550b-1a52-4dc5-9eb3-d96895a82e87",
+      "startedAt": "2026-12-17T22:13:13.045Z",
+      "finishedAt": "2026-12-17T22:13:21.879Z",
+      "status": "failed",
+      "reason": "Editorial judgment could not run (groq:llama-3.3-70b-versatile: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n; groq:llama-3.1-8b-instant: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.1-8b-instant` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n; gemini:gemini-2.0-flash: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen). Nothing was published.",
+      "domain": "AI Security",
+      "discovered": 52,
+      "kept": 8,
+      "dropped": 44,
+      "failures": [],
+      "memory": {
+        "available": false,
+        "failures": 8
+      }
+    },
+    {
       "id": "81e82996-b94d-4f90-8c16-db467547bddd",
       "startedAt": "2026-12-17T16:40:21.249Z",
       "finishedAt": "2026-12-17T16:40:30.576Z",
@@ -3260,22 +3276,6 @@
       "memory": {
         "available": false,
         "failures": 2
-      }
-    },
-    {
-      "id": "9341e365-f093-42c3-80c9-03a16c4a9114",
-      "startedAt": "2026-10-13T21:19:36.702Z",
-      "finishedAt": "2026-10-13T21:19:45.847Z",
-      "status": "failed",
-      "reason": "Editorial judgment could not run (groq:llama-3.3-70b-versatile: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n; groq:llama-3.1-8b-instant: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.1-8b-instant` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n; gemini:gemini-2.0-flash: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen). Nothing was published.",
-      "domain": "AI Security",
-      "discovered": 39,
-      "kept": 4,
-      "dropped": 35,
-      "failures": [],
-      "memory": {
-        "available": false,
-        "failures": 4
       }
     }
   ]
