@@ -4,10 +4,397 @@
       "id": "hackernews:51012217",
       "title": "Tell HN: Azure Artifact Signing has blocked osquery OSS releases for 2 months",
       "url": "https://news.ycombinator.com/item?id=51012217",
-      "reason": "not read this cycle: ranked 13 of 16 by the pre-filter, below the top 12 the editor reviews",
+      "reason": "not read this cycle: ranked 13 of 14 by the pre-filter, below the top 12 the editor reviews",
       "stage": "editor",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39707v1",
+      "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
+      "url": "https://arxiv.org/abs/2612.39707v1",
+      "reason": "not read this cycle: ranked 14 of 14 by the pre-filter, below the top 12 the editor reviews",
+      "stage": "editor",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "hackernews:51039415",
+      "title": "TIL: MacBooks are accessible from Claude Mobile with lid closed",
+      "url": "https://news.ycombinator.com/item?id=51039415",
+      "reason": "no domain term appears in the title or abstract",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "hackernews:51025861",
+      "title": "Show HN: I log AI outages, breaches, CVEs, capability, etc. from 170 sources",
+      "url": "https://singularityrecord.com",
+      "reason": "only generic AI vocabulary matched (ai), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "hackernews:51022545",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "reason": "only generic AI vocabulary matched (ai), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "hackernews:51010557",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "reason": "only generic AI vocabulary matched (ai, models), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "hackernews:51036960",
+      "title": "AI threatens security online, but these Cold War broadcasts remain uncrackable",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+      "reason": "same story as \"AI threatens security online, but these Cold War broadcasts remain uncrackable\" from hackernews",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "hackernews:51031290",
+      "title": "Ask HN: Can there ever be too much encryption?",
+      "url": "https://news.ycombinator.com/item?id=51031290",
+      "reason": "same story as \"Ask HN: Can there ever be too much encryption?\" from hackernews",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "hackernews:51026753",
+      "title": "No human or AI has collected our security bounty yet",
+      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+      "reason": "same story as \"No human or AI has collected our security bounty yet\" from hackernews",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "hackernews:51022786",
+      "title": "I have an AI proof stack. I know how to defeat AI",
+      "url": "https://news.ycombinator.com/item?id=51022786",
+      "reason": "same story as \"I have an AI proof stack. I know how to defeat AI\" from hackernews",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "hackernews:51021662",
+      "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+      "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+      "reason": "same story as \"We found two security vulnerabilities in PewDiePie's Odysseus AI workspace\" from hackernews",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "hackernews:51019218",
+      "title": "Ivanti pulls its IT service management cloud offline after AI-powered attack",
+      "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+      "reason": "same story as \"Ivanti pulls its IT service management cloud offline after AI-powered attack\" from hackernews",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "hackernews:51018625",
+      "title": "ServiceNow AI Platform – Sandbox Escape Security Issue",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-138442",
+      "reason": "same story as \"ServiceNow AI Platform – Sandbox Escape Security Issue\" from hackernews",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "hackernews:51016956",
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "reason": "same story as \"A Kill Switch for AI Chips Is a Security Nightmare\" from hackernews",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "hackernews:51014124",
+      "title": "Show HN: Truediff – give your AI agent the full diff of a dependency update",
+      "url": "https://truediff.onetothousand.com",
+      "reason": "same story as \"Show HN: Truediff – give your AI agent the full diff of a dependency update\" from hackernews",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39769v1",
+      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+      "url": "https://arxiv.org/abs/2612.39769v1",
+      "reason": "only generic AI vocabulary matched (model), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39768v1",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "url": "https://arxiv.org/abs/2612.39768v1",
+      "reason": "only generic AI vocabulary matched (model), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39754v1",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "url": "https://arxiv.org/abs/2612.39754v1",
+      "reason": "no domain term appears in the title or abstract",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39749v1",
+      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+      "url": "https://arxiv.org/abs/2612.39749v1",
+      "reason": "only generic AI vocabulary matched (ai, model), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39747v1",
+      "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+      "url": "https://arxiv.org/abs/2612.39747v1",
+      "reason": "no domain term appears in the title or abstract",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39744v1",
+      "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+      "url": "https://arxiv.org/abs/2612.39744v1",
+      "reason": "no domain term appears in the title or abstract",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39741v1",
+      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "url": "https://arxiv.org/abs/2612.39741v1",
+      "reason": "only generic AI vocabulary matched (model), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39739v1",
+      "title": "The Harness: One Agent Harness for Anything that Acts",
+      "url": "https://arxiv.org/abs/2612.39739v1",
+      "reason": "only generic AI vocabulary matched (model, models), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39729v1",
+      "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+      "url": "https://arxiv.org/abs/2612.39729v1",
+      "reason": "no domain term appears in the title or abstract",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39727v1",
+      "title": "A harness for evaluating coding agents that build surrogate models",
+      "url": "https://arxiv.org/abs/2612.39727v1",
+      "reason": "only generic AI vocabulary matched (machine learning, model, models), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39725v1",
+      "title": "Axisymmetry-informed Neural Operators",
+      "url": "https://arxiv.org/abs/2612.39725v1",
+      "reason": "no domain term appears in the title or abstract",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39723v1",
+      "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+      "url": "https://arxiv.org/abs/2612.39723v1",
+      "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39708v1",
+      "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+      "url": "https://arxiv.org/abs/2612.39708v1",
+      "reason": "only generic AI vocabulary matched (model, models), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39703v1",
+      "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+      "url": "https://arxiv.org/abs/2612.39703v1",
+      "reason": "no domain term appears in the title or abstract",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39702v1",
+      "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+      "url": "https://arxiv.org/abs/2612.39702v1",
+      "reason": "only generic AI vocabulary matched (model, models, research), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39699v1",
+      "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+      "url": "https://arxiv.org/abs/2612.39699v1",
+      "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39698v1",
+      "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
+      "url": "https://arxiv.org/abs/2612.39698v1",
+      "reason": "only generic AI vocabulary matched (model, models), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39690v1",
+      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+      "url": "https://arxiv.org/abs/2612.39690v1",
+      "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39689v1",
+      "title": "Gradient Descent is Optimal for Nonconvex Optimization when $d \\geq 7$",
+      "url": "https://arxiv.org/abs/2612.39689v1",
+      "reason": "only generic AI vocabulary matched (algorithm), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39682v1",
+      "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
+      "url": "https://arxiv.org/abs/2612.39682v1",
+      "reason": "only generic AI vocabulary matched (model, models), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39668v1",
+      "title": "WSDM Cup: Writing Agents for Community Notes",
+      "url": "https://arxiv.org/abs/2612.39668v1",
+      "reason": "only generic AI vocabulary matched (algorithm), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39664v1",
+      "title": "Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability",
+      "url": "https://arxiv.org/abs/2612.39664v1",
+      "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39660v1",
+      "title": "Interpretable Speaker Verification via a Structured Speaker World Model",
+      "url": "https://arxiv.org/abs/2612.39660v1",
+      "reason": "only generic AI vocabulary matched (model), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39658v1",
+      "title": "Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention",
+      "url": "https://arxiv.org/abs/2612.39658v1",
+      "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39656v1",
+      "title": "Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers",
+      "url": "https://arxiv.org/abs/2612.39656v1",
+      "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39655v1",
+      "title": "From Artificial Intelligence to Synthesized Intelligence: Toward Honest, Capable, and Deterministic Cognition",
+      "url": "https://arxiv.org/abs/2612.39655v1",
+      "reason": "only generic AI vocabulary matched (artificial intelligence, models), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39637v1",
+      "title": "SPAR: Learning VLM Risk from Structured Peer Agreement",
+      "url": "https://arxiv.org/abs/2612.39637v1",
+      "reason": "only generic AI vocabulary matched (model, models), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39633v1",
+      "title": "The Geometry of Action-Induced Change in World Models",
+      "url": "https://arxiv.org/abs/2612.39633v1",
+      "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
+    },
+    {
+      "id": "arxiv:2612.39630v1",
+      "title": "Finding the Zeitgeist in Time Series Foundation Models",
+      "url": "https://arxiv.org/abs/2612.39630v1",
+      "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-24T17:19:30.128Z",
+      "cycleId": "2530de7d-b9f0-4afd-a0e8-3ad34784cc5f"
     },
     {
       "id": "hackernews:51007316",
@@ -24,114 +411,6 @@
       "url": "https://news.ycombinator.com/item?id=51008667",
       "reason": "not read this cycle: ranked 15 of 16 by the pre-filter, below the top 12 the editor reviews",
       "stage": "editor",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39707v1",
-      "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
-      "url": "https://arxiv.org/abs/2612.39707v1",
-      "reason": "not read this cycle: ranked 16 of 16 by the pre-filter, below the top 12 the editor reviews",
-      "stage": "editor",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "hackernews:51025861",
-      "title": "Show HN: I log AI outages, breaches, CVEs, capability, etc. from 170 sources",
-      "url": "https://singularityrecord.com",
-      "reason": "only generic AI vocabulary matched (ai), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "hackernews:51022545",
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "reason": "only generic AI vocabulary matched (ai), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "hackernews:51010557",
-      "title": "Anthropic is speedrunning the \"trust\" problem",
-      "url": "https://news.ycombinator.com/item?id=51010557",
-      "reason": "only generic AI vocabulary matched (ai, models), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "hackernews:51031290",
-      "title": "Ask HN: Can there ever be too much encryption?",
-      "url": "https://news.ycombinator.com/item?id=51031290",
-      "reason": "same story as \"Ask HN: Can there ever be too much encryption?\" from hackernews",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "hackernews:51026753",
-      "title": "No human or AI has collected our security bounty yet",
-      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
-      "reason": "same story as \"No human or AI has collected our security bounty yet\" from hackernews",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "hackernews:51022786",
-      "title": "I have an AI proof stack. I know how to defeat AI",
-      "url": "https://news.ycombinator.com/item?id=51022786",
-      "reason": "same story as \"I have an AI proof stack. I know how to defeat AI\" from hackernews",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "hackernews:51021662",
-      "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
-      "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
-      "reason": "same story as \"We found two security vulnerabilities in PewDiePie's Odysseus AI workspace\" from hackernews",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "hackernews:51019218",
-      "title": "Ivanti pulls its IT service management cloud offline after AI-powered attack",
-      "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
-      "reason": "same story as \"Ivanti pulls its IT service management cloud offline after AI-powered attack\" from hackernews",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "hackernews:51018625",
-      "title": "ServiceNow AI Platform – Sandbox Escape Security Issue",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-138442",
-      "reason": "same story as \"ServiceNow AI Platform – Sandbox Escape Security Issue\" from hackernews",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "hackernews:51016956",
-      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "reason": "same story as \"A Kill Switch for AI Chips Is a Security Nightmare\" from hackernews",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "hackernews:51014124",
-      "title": "Show HN: Truediff – give your AI agent the full diff of a dependency update",
-      "url": "https://truediff.onetothousand.com",
-      "reason": "same story as \"Show HN: Truediff – give your AI agent the full diff of a dependency update\" from hackernews",
-      "stage": "prefilter",
       "rejectedAt": "2026-12-24T08:58:08.814Z",
       "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
     },
@@ -158,267 +437,6 @@
       "title": "Show HN: LightsOff – from GitHub issue to a PR for review",
       "url": "https://daneb.github.io/lightsOff/",
       "reason": "same story as \"Show HN: LightsOff – from GitHub issue to a PR for review\" from hackernews",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39769v1",
-      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
-      "url": "https://arxiv.org/abs/2612.39769v1",
-      "reason": "only generic AI vocabulary matched (model), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39768v1",
-      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-      "url": "https://arxiv.org/abs/2612.39768v1",
-      "reason": "only generic AI vocabulary matched (model), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39754v1",
-      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-      "url": "https://arxiv.org/abs/2612.39754v1",
-      "reason": "no domain term appears in the title or abstract",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39749v1",
-      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
-      "url": "https://arxiv.org/abs/2612.39749v1",
-      "reason": "only generic AI vocabulary matched (ai, model), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39747v1",
-      "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
-      "url": "https://arxiv.org/abs/2612.39747v1",
-      "reason": "no domain term appears in the title or abstract",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39744v1",
-      "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
-      "url": "https://arxiv.org/abs/2612.39744v1",
-      "reason": "no domain term appears in the title or abstract",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39741v1",
-      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
-      "url": "https://arxiv.org/abs/2612.39741v1",
-      "reason": "only generic AI vocabulary matched (model), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39739v1",
-      "title": "The Harness: One Agent Harness for Anything that Acts",
-      "url": "https://arxiv.org/abs/2612.39739v1",
-      "reason": "only generic AI vocabulary matched (model, models), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39729v1",
-      "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
-      "url": "https://arxiv.org/abs/2612.39729v1",
-      "reason": "no domain term appears in the title or abstract",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39727v1",
-      "title": "A harness for evaluating coding agents that build surrogate models",
-      "url": "https://arxiv.org/abs/2612.39727v1",
-      "reason": "only generic AI vocabulary matched (machine learning, model, models), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39725v1",
-      "title": "Axisymmetry-informed Neural Operators",
-      "url": "https://arxiv.org/abs/2612.39725v1",
-      "reason": "no domain term appears in the title or abstract",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39723v1",
-      "title": "Marlin: Recurrent KV Memory for Looped Language Models",
-      "url": "https://arxiv.org/abs/2612.39723v1",
-      "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39708v1",
-      "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
-      "url": "https://arxiv.org/abs/2612.39708v1",
-      "reason": "only generic AI vocabulary matched (model, models), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39703v1",
-      "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
-      "url": "https://arxiv.org/abs/2612.39703v1",
-      "reason": "no domain term appears in the title or abstract",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39702v1",
-      "title": "ResearchTree: Measuring the Research Horizon of Language Models",
-      "url": "https://arxiv.org/abs/2612.39702v1",
-      "reason": "only generic AI vocabulary matched (model, models, research), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39699v1",
-      "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
-      "url": "https://arxiv.org/abs/2612.39699v1",
-      "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39698v1",
-      "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
-      "url": "https://arxiv.org/abs/2612.39698v1",
-      "reason": "only generic AI vocabulary matched (model, models), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39690v1",
-      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
-      "url": "https://arxiv.org/abs/2612.39690v1",
-      "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39689v1",
-      "title": "Gradient Descent is Optimal for Nonconvex Optimization when $d \\geq 7$",
-      "url": "https://arxiv.org/abs/2612.39689v1",
-      "reason": "only generic AI vocabulary matched (algorithm), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39682v1",
-      "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
-      "url": "https://arxiv.org/abs/2612.39682v1",
-      "reason": "only generic AI vocabulary matched (model, models), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39668v1",
-      "title": "WSDM Cup: Writing Agents for Community Notes",
-      "url": "https://arxiv.org/abs/2612.39668v1",
-      "reason": "only generic AI vocabulary matched (algorithm), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39664v1",
-      "title": "Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability",
-      "url": "https://arxiv.org/abs/2612.39664v1",
-      "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39660v1",
-      "title": "Interpretable Speaker Verification via a Structured Speaker World Model",
-      "url": "https://arxiv.org/abs/2612.39660v1",
-      "reason": "only generic AI vocabulary matched (model), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39658v1",
-      "title": "Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention",
-      "url": "https://arxiv.org/abs/2612.39658v1",
-      "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39656v1",
-      "title": "Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers",
-      "url": "https://arxiv.org/abs/2612.39656v1",
-      "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39655v1",
-      "title": "From Artificial Intelligence to Synthesized Intelligence: Toward Honest, Capable, and Deterministic Cognition",
-      "url": "https://arxiv.org/abs/2612.39655v1",
-      "reason": "only generic AI vocabulary matched (artificial intelligence, models), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39637v1",
-      "title": "SPAR: Learning VLM Risk from Structured Peer Agreement",
-      "url": "https://arxiv.org/abs/2612.39637v1",
-      "reason": "only generic AI vocabulary matched (model, models), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39633v1",
-      "title": "The Geometry of Action-Induced Change in World Models",
-      "url": "https://arxiv.org/abs/2612.39633v1",
-      "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-24T08:58:08.814Z",
-      "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
-    },
-    {
-      "id": "arxiv:2612.39630v1",
-      "title": "Finding the Zeitgeist in Time Series Foundation Models",
-      "url": "https://arxiv.org/abs/2612.39630v1",
-      "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
       "stage": "prefilter",
       "rejectedAt": "2026-12-24T08:58:08.814Z",
       "cycleId": "c2b2e817-ebd2-4449-96d4-3152f5f5c8da"
@@ -1940,24 +1958,6 @@
       "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
       "url": "https://arxiv.org/abs/2612.29444v1",
       "reason": "only generic AI vocabulary matched (model, models), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-20T23:39:57.681Z",
-      "cycleId": "ab564338-c474-45b1-8f7c-df92d628180e"
-    },
-    {
-      "id": "arxiv:2612.29437v1",
-      "title": "Joint Discrete Diffusion",
-      "url": "https://arxiv.org/abs/2612.29437v1",
-      "reason": "only generic AI vocabulary matched (model, models), nothing specific to the domain",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-20T23:39:57.681Z",
-      "cycleId": "ab564338-c474-45b1-8f7c-df92d628180e"
-    },
-    {
-      "id": "arxiv:2612.29435v1",
-      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
-      "url": "https://arxiv.org/abs/2612.29435v1",
-      "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
       "stage": "prefilter",
       "rejectedAt": "2026-12-20T23:39:57.681Z",
       "cycleId": "ab564338-c474-45b1-8f7c-df92d628180e"
