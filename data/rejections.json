@@ -6,8 +6,8 @@
       "url": "https://news.ycombinator.com/item?id=51060159",
       "reason": "only generic AI vocabulary matched (ai), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "hackernews:51059288",
@@ -15,8 +15,8 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
       "reason": "only generic AI vocabulary matched (model), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "hackernews:51050883",
@@ -24,8 +24,8 @@
       "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
       "reason": "no domain term appears in the title or abstract",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "hackernews:51046649",
@@ -33,8 +33,17 @@
       "url": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/",
       "reason": "only generic AI vocabulary matched (ai), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
+    },
+    {
+      "id": "hackernews:51069030",
+      "title": "Security in the Age of AI – Communications of the ACM",
+      "url": "https://cacm.acm.org/blogcacm/security-in-the-age-of-ai/",
+      "reason": "same story as \"Security in the Age of AI – Communications of the ACM\" from hackernews",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "hackernews:51053747",
@@ -42,8 +51,8 @@
       "url": "https://vernolabs.ai/ai-incidents",
       "reason": "same story as \"Security breaches where AI was the attacker, entry point or cause\" from hackernews",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "hackernews:51052163",
@@ -51,17 +60,8 @@
       "url": "https://news.ycombinator.com/item?id=51052163",
       "reason": "same story as \"AI is accelerating cyberattacks. The playbook looks familiar\" from hackernews",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
-    },
-    {
-      "id": "hackernews:51043598",
-      "title": "Real-time security oversight for autonomous AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "reason": "same story as \"Real-time security oversight for autonomous AI agents\" from hackernews",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41455v1",
@@ -69,8 +69,8 @@
       "url": "https://arxiv.org/abs/2612.41455v1",
       "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41454v1",
@@ -78,8 +78,8 @@
       "url": "https://arxiv.org/abs/2612.41454v1",
       "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41447v1",
@@ -87,8 +87,8 @@
       "url": "https://arxiv.org/abs/2612.41447v1",
       "reason": "only generic AI vocabulary matched (model, models), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41437v1",
@@ -96,8 +96,8 @@
       "url": "https://arxiv.org/abs/2612.41437v1",
       "reason": "only generic AI vocabulary matched (model, models), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41435v1",
@@ -105,8 +105,8 @@
       "url": "https://arxiv.org/abs/2612.41435v1",
       "reason": "only generic AI vocabulary matched (models, research), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41432v1",
@@ -114,8 +114,8 @@
       "url": "https://arxiv.org/abs/2612.41432v1",
       "reason": "only generic AI vocabulary matched (models, algorithm), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41428v1",
@@ -123,8 +123,8 @@
       "url": "https://arxiv.org/abs/2612.41428v1",
       "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41423v1",
@@ -132,8 +132,8 @@
       "url": "https://arxiv.org/abs/2612.41423v1",
       "reason": "only generic AI vocabulary matched (ai), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41421v1",
@@ -141,8 +141,8 @@
       "url": "https://arxiv.org/abs/2612.41421v1",
       "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41420v1",
@@ -150,8 +150,8 @@
       "url": "https://arxiv.org/abs/2612.41420v1",
       "reason": "no domain term appears in the title or abstract",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41419v1",
@@ -159,8 +159,8 @@
       "url": "https://arxiv.org/abs/2612.41419v1",
       "reason": "only generic AI vocabulary matched (model), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41408v1",
@@ -168,8 +168,8 @@
       "url": "https://arxiv.org/abs/2612.41408v1",
       "reason": "no domain term appears in the title or abstract",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41406v1",
@@ -177,8 +177,8 @@
       "url": "https://arxiv.org/abs/2612.41406v1",
       "reason": "only generic AI vocabulary matched (model), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41404v1",
@@ -186,8 +186,8 @@
       "url": "https://arxiv.org/abs/2612.41404v1",
       "reason": "no domain term appears in the title or abstract",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41400v1",
@@ -195,8 +195,8 @@
       "url": "https://arxiv.org/abs/2612.41400v1",
       "reason": "only generic AI vocabulary matched (algorithm), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41392v1",
@@ -204,8 +204,8 @@
       "url": "https://arxiv.org/abs/2612.41392v1",
       "reason": "only generic AI vocabulary matched (ai), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41391v1",
@@ -213,8 +213,8 @@
       "url": "https://arxiv.org/abs/2612.41391v1",
       "reason": "no domain term appears in the title or abstract",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41368v1",
@@ -222,8 +222,8 @@
       "url": "https://arxiv.org/abs/2612.41368v1",
       "reason": "no domain term appears in the title or abstract",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41344v1",
@@ -231,8 +231,8 @@
       "url": "https://arxiv.org/abs/2612.41344v1",
       "reason": "only generic AI vocabulary matched (model), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41338v1",
@@ -240,8 +240,8 @@
       "url": "https://arxiv.org/abs/2612.41338v1",
       "reason": "only generic AI vocabulary matched (model, models), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41334v1",
@@ -249,8 +249,8 @@
       "url": "https://arxiv.org/abs/2612.41334v1",
       "reason": "only generic AI vocabulary matched (ai, models), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41332v1",
@@ -258,8 +258,8 @@
       "url": "https://arxiv.org/abs/2612.41332v1",
       "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41317v1",
@@ -267,8 +267,8 @@
       "url": "https://arxiv.org/abs/2612.41317v1",
       "reason": "only generic AI vocabulary matched (ai), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41309v1",
@@ -276,8 +276,8 @@
       "url": "https://arxiv.org/abs/2612.41309v1",
       "reason": "only generic AI vocabulary matched (machine learning, models), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41307v1",
@@ -285,14 +285,23 @@
       "url": "https://arxiv.org/abs/2612.41307v1",
       "reason": "only generic AI vocabulary matched (model, models), nothing specific to the domain",
       "stage": "prefilter",
-      "rejectedAt": "2026-12-26T21:59:42.686Z",
-      "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
     },
     {
       "id": "arxiv:2612.41301v1",
       "title": "MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions",
       "url": "https://arxiv.org/abs/2612.41301v1",
       "reason": "only generic AI vocabulary matched (models), nothing specific to the domain",
+      "stage": "prefilter",
+      "rejectedAt": "2026-12-27T01:39:11.223Z",
+      "cycleId": "870ce2e5-bb62-44d9-87aa-bb0f795eb902"
+    },
+    {
+      "id": "hackernews:51043598",
+      "title": "Real-time security oversight for autonomous AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "reason": "same story as \"Real-time security oversight for autonomous AI agents\" from hackernews",
       "stage": "prefilter",
       "rejectedAt": "2026-12-26T21:59:42.686Z",
       "cycleId": "9267cf89-c3f7-4f18-8df9-d132ac9a06bb"
@@ -1967,15 +1976,6 @@
       "title": "Efficient First-Order Contextual Bandits with Large Action Spaces",
       "url": "https://arxiv.org/abs/2612.34157v1",
       "reason": "no domain term appears in the title or abstract",
-      "stage": "prefilter",
-      "rejectedAt": "2026-12-22T06:49:41.260Z",
-      "cycleId": "46813ed0-1477-43b2-8662-cd4e8fdf0959"
-    },
-    {
-      "id": "arxiv:2612.34155v1",
-      "title": "Learning near-identity transport from unlabelled particle snapshots",
-      "url": "https://arxiv.org/abs/2612.34155v1",
-      "reason": "only generic AI vocabulary matched (model), nothing specific to the domain",
       "stage": "prefilter",
       "rejectedAt": "2026-12-22T06:49:41.260Z",
       "cycleId": "46813ed0-1477-43b2-8662-cd4e8fdf0959"
